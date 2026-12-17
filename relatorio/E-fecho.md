@@ -1,0 +1,1 @@
+# Ligação entre as equipas
