@@ -1,0 +1,4 @@
+registo/B1-DMARC_20261219_183232Z_ZRZpG6.txt  |  2026-12-19 18:32:32 UTC
+$ dig +short TXT _dmarc.bancoimbondeiro.com
+"v=DMARC1; p=none"
+Código de saída do dig = 0

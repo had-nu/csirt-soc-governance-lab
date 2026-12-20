@@ -1,0 +1,3 @@
+UTC 20261219_230657Z
+SHA-256 
+https://www.virustotal.com/gui/file/

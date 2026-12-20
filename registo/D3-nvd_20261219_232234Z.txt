@@ -1,0 +1,11 @@
+{
+  "id": "CVE-2026-152079",
+  "cvss": [
+    {
+      "source": "security@acronis.com",
+      "version": "3.0",
+      "score": 8.8,
+      "severity": "HIGH"
+    }
+  ]
+}

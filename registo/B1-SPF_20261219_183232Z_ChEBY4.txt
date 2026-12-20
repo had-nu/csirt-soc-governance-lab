@@ -1,0 +1,5 @@
+registo/B1-SPF_20261219_183232Z_ChEBY4.txt  |  2026-12-19 18:32:32 UTC
+$ dig +short TXT bancoimbondeiro.com
+"v=spf1 a mx ~all"
+"perimetrix-verify=K4Pqbj_3fewIleKohfdG85d7ptoIWZLr"
+Código de saída do dig = 0

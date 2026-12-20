@@ -1,0 +1,4 @@
+registo/B1-MX_20261219_183232Z_Okk7if.txt  |  2026-12-19 18:32:32 UTC
+$ dig +short MX bancoimbondeiro.com
+[Sem saída visível de dig +short]
+Código de saída do dig = 0

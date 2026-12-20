@@ -1,0 +1,12 @@
+2026-12-19 19:09:25 UTC
+URL: https://crt.sh/?q=%25.bancoimbondeiro.com&output=json
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+HTTP 502 | 150 bytes
+Código de saída do curl: 0

@@ -1,0 +1,4 @@
+registo/B1-A_20261219_183232Z_jfKlnm.txt  |  2026-12-19 18:32:32 UTC
+$ dig +short bancoimbondeiro.com
+46.225.79.142
+Código de saída do dig = 0

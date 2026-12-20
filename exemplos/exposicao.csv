@@ -1,0 +1,7 @@
+data_utc,fonte,observacao,limite,decisao_proposta
+2026-12-19,DNS · MX,A consulta abreviada não apresentou registos MX.,O resultado não determina se o domínio recebe correio.,Confirmar com o responsável pelo serviço se o domínio recebe correio.
+2026-12-19,DNS · SPF,A política termina em ~all (softfail).,O resultado isolado não permite avaliar a entrega de uma mensagem.,Inventariar os remetentes autorizados.
+2026-12-19,DNS · DMARC,Política p=none sem destino rua publicado.,Não há dados de alinhamento dos remetentes nesta recolha.,Rever os relatórios agregados e validar o alinhamento antes de alterar a política.
+2026-12-19,crt.sh,O pedido das 19:09:25 devolveu HTTP 502. A repetição às 19:09:49 devolveu HTTP 200 e uma lista vazia.,Uma resposta vazia de um índice não prova ausência de certificados.,Comparar com outra fonte de Certificate Transparency.
+2026-12-19,Cert Spotter,Três emissões válidas na consulta. Duas da Let’s Encrypt e uma da Google Trust Services.,Um certificado wildcard não enumera os nomes que abrange.,Conciliar os nomes explícitos com o inventário de ativos.
+2026-12-19,Shodan InternetDB,Oito portas e 139 identificadores CVE distintos associados ao endereço consultado.,Os dados podem estar desatualizados ou refletir infraestrutura partilhada.,"Validar titularidade, necessidade de exposição e versões instaladas com a equipa responsável."

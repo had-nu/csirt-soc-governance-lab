@@ -1,0 +1,6 @@
+{
+  "cveID": "CVE-2026-152079",
+  "product": "Acronis Backup",
+  "dateAdded": "2026-12-18",
+  "dueDate": "2027-01-01"
+}

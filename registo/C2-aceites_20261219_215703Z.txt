@@ -1,0 +1,2 @@
+Dec 16 01:02:58 srv-web01 sshd[2104]: Accepted password for mferreira from 198.51.100.23 port 40026 ssh2
+Dec 16 02:14:29 srv-web01 sshd[2240]: Accepted password for admin from 203.0.113.45 port 51160 ssh2
